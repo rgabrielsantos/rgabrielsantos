@@ -15,5 +15,5 @@ Minha busca por uma oportunidade como **Estagiário em TI** é um compromisso co
 
 **📫 Vamos conversar?**
 Estou sempre aberto a conexões para trocar ideias sobre inovação, automação e desenvolvimento de sistemas.
-* [LinkedIn](www.linkedin.com/in/rgabrielsantosdev)
+* LinkedIn: www.linkedin.com/in/rgabrielsantosdev
 * E-mail: rgabrielsantos.ti@outlook.com
